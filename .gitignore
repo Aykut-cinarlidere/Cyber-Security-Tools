@@ -1,0 +1,14 @@
+# Gereksiz sistem dosyaları
+__pycache__/
+*.pyc
+
+# Derleme klasörleri
+build/
+dist/
+*.spec
+
+*.exe
+
+# Editör ayarları
+.vscode/
+.idea/
