@@ -1,9 +1,16 @@
-# Excel Sheet Unlocker (GUI)
+# Cyber Security Tools
 
-Python ve CustomTkinter ile geliştirilmiş, şifre korumalı Excel sayfalarının (Sheet Protection) kilidini kaldıran araç.
+Bu depo, siber güvenlik çalışmalarımda kullandığım araçları ve yapay zeka desteğiyle geliştirdiğim kendi yazılımlarımı içerir.
 
+## Projeler
 
-##  Kurulum (Kaynak Kod)
-```bash
-pip install -r requirements.txt
-python src/main.py
+### 1. Excel Sheet Unlocker
+Şifre korumalı Excel sayfalarının (Sheet Protection) korumasını kaldıran Python tabanlı araç.
+
+- **Dizin:** /Excel_Unlocker
+- **Sürüm:** v1.0
+- **Özellikler:** Toplu işlem yapabilme, GUI desteği.
+
+---
+
+*Yeni araçlar eklendikçe liste güncellenecektir.*
